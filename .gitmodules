@@ -1,0 +1,9 @@
+[submodule "src_SimpleClock"]
+	path = src_SimpleClock
+	url = https://github.com/minervarr/src_SimpleClock.git
+[submodule "src_AudioEngine"]
+	path = src_AudioEngine
+	url = https://github.com/minervarr/src_AudioEngine.git
+[submodule "src_ArchiveEngine"]
+	path = src_ArchiveEngine
+	url = https://github.com/minervarr/src_ArchiveEngine.git
