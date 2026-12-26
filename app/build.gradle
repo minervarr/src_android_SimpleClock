@@ -44,15 +44,11 @@ android {
         }
     }
 
-    // AppShellActivity.java (the NativeActivity subclass MainActivity extends) lives
-    // in app_shell; its own CMake cannot compile Java, so Gradle does.
-    // The shared checkout is the sibling repository ../src_VkCanvasLbLaw; override it with the
-    // Gradle property VK_CANVAS_DIR (-PVK_CANVAS_DIR=/path/to/src_VkCanvasLbLaw). The same
-    // property is forwarded to CMake so Java and C++ always read the same checkout.
-    def vkCanvasDir = project.hasProperty('VK_CANVAS_DIR') ? project.property('VK_CANVAS_DIR')
-                    : file('../../src_VkCanvasLbLaw').absolutePath
+    // AppShellActivity.java (the NativeActivity subclass MainActivity extends) lives in this
+    // repository's glue/app_shell/java (recipe: doc_VkCanvasLbLaw/recipes/RECIPE_ANDROID.tex); its own
+    // CMake cannot compile Java, so Gradle does. VK_CANVAS_DIR (-P) is only forwarded to CMake.
     sourceSets {
-        main.java.srcDirs += vkCanvasDir + '/app_shell/platform/android/java'
+        main.java.srcDirs += file('../glue/app_shell/java').absolutePath
     }
 
     // Release signing: nothing secret lives in the repo. Pass the keystore as Gradle

@@ -7,3 +7,9 @@
 [submodule "src_ArchiveEngine"]
 	path = src_ArchiveEngine
 	url = https://github.com/minervarr/src_ArchiveEngine.git
+[submodule "src_VkCanvasLbLaw"]
+	path = src_VkCanvasLbLaw
+	url = https://github.com/minervarr/src_VkCanvasLbLaw.git
+[submodule "src_VulkanFontEngine"]
+	path = src_VulkanFontEngine
+	url = https://github.com/minervarr/src_VulkanFontEngine.git
