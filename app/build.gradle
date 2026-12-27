@@ -49,6 +49,8 @@ android {
     // CMake cannot compile Java, so Gradle does. VK_CANVAS_DIR (-P) is only forwarded to CMake.
     sourceSets {
         main.java.srcDirs += file('../glue/app_shell/java').absolutePath
+        // The voice clips are essential assets: every platform ships the ones of the submodule.
+        main.assets.srcDirs += file('../src_SimpleClock/assets/clips').absolutePath
     }
 
     // Release signing: nothing secret lives in the repo. Pass the keystore as Gradle
