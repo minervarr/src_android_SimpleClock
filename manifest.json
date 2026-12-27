@@ -12,9 +12,9 @@
   "targetSdk": 36,
   "framework": {
     "vk_canvas": {
-      "path": "../src_VkCanvasLbLaw",
-      "url": "https://github.com/minervarr/src_VkCanvasLbLaw.git",
-      "shared": "one checkout next to the apps (no per-app copy); also ../src_VulkanFontEngine and ../src_VkCompute",
+      "path": "../src_VulkanCanvas",
+      "url": "https://github.com/minervarr/src_VulkanCanvas.git",
+      "shared": "one checkout next to the apps (no per-app copy); also ../src_VulkanFontEngine and ../src_VulkanCompute",
       "since": "M0",
       "includes": [
         "app_shell"

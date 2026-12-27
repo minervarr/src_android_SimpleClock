@@ -2,13 +2,13 @@ cmake_minimum_required(VERSION 3.22.1)
 project(simple_clock_android C CXX)
 
 # ---- First-party libraries: git submodules of THIS repository, named exactly like their repos
-# (src_VkCanvasLbLaw, src_VulkanFontEngine). Override with -DVK_CANVAS_DIR=... -DFONT_ENGINE_DIR=...
-# src_VkCompute is NOT bundled: it is only used by the font engine's optional font_exact target,
+# (src_VulkanCanvas, src_VulkanFontEngine). Override with -DVK_CANVAS_DIR=... -DFONT_ENGINE_DIR=...
+# src_VulkanCompute is NOT bundled: it is only used by the font engine's optional font_exact target,
 # which this application does not build.
-set(VK_CANVAS_DIR   "${CMAKE_CURRENT_LIST_DIR}/src_VkCanvasLbLaw"   CACHE PATH "src_VkCanvasLbLaw checkout")
+set(VK_CANVAS_DIR   "${CMAKE_CURRENT_LIST_DIR}/src_VulkanCanvas"   CACHE PATH "src_VulkanCanvas checkout")
 set(FONT_ENGINE_DIR "${CMAKE_CURRENT_LIST_DIR}/src_VulkanFontEngine" CACHE PATH "src_VulkanFontEngine checkout")
 # The Android platform glue (NativeActivity backend, app_shell Host, AppShellActivity.java) lives in glue/
-# of this repository: working copy of doc_VkCanvasLbLaw/recipes/RECIPE_ANDROID.tex.
+# of this repository: working copy of doc_VulkanCanvas/recipes/RECIPE_ANDROID.tex.
 set(GLUE_DIR "${CMAKE_CURRENT_LIST_DIR}/glue")
 # Reached from app/build.gradle's externalNativeBuild.cmake.path. This repository is the Android
 # application: it contains the essential repository src_SimpleClock (core + shared GUI) and the engines

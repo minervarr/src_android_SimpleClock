@@ -45,7 +45,7 @@ android {
     }
 
     // AppShellActivity.java (the NativeActivity subclass MainActivity extends) lives in this
-    // repository's glue/app_shell/java (recipe: doc_VkCanvasLbLaw/recipes/RECIPE_ANDROID.tex); its own
+    // repository's glue/app_shell/java (recipe: doc_VulkanCanvas/recipes/RECIPE_ANDROID.tex); its own
     // CMake cannot compile Java, so Gradle does. VK_CANVAS_DIR (-P) is only forwarded to CMake.
     sourceSets {
         main.java.srcDirs += file('../glue/app_shell/java').absolutePath
